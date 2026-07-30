@@ -460,17 +460,17 @@ class OTC(object):
 
 def dict2otc(d):
     return OTC(
-        user_phone_number=d['user_phone_number'],
-        user_password=d['user_password'],
-        now_ip=d['now_ip'],
-        phone_device_id=d['phone_device_id'],
-        imei_id=d['imei_id'],
-        session_id=d['session_id'],
-        user_id=d['user_id'],
-        is_logined=d['is_logined'],
-        otc_pid=d['otc_pid'],
-        otc_device_id=d['otc_device_id'],
-        usb_num=d['usb_num']
+        user_phone_number=d.get('user_phone_number'),
+        user_password=d.get('user_password'),
+        now_ip=d.get('now_ip'),
+        phone_device_id=d.get('phone_device_id'),
+        imei_id=d.get('imei_id'),
+        session_id=d.get('session_id'),
+        user_id=d.get('user_id'),
+        is_logined=d.get('is_logined', False),
+        otc_pid=d.get('otc_pid'),
+        otc_device_id=d.get('otc_device_id'),
+        usb_num=d.get('usb_num', 0)
     )
 
 
